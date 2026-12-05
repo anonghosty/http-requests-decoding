@@ -46,7 +46,7 @@ pull requests or other projects.
 
 ## What happens next
 
-The maintainer works out the encoding offline, writes a decoder and its tests with **made-up** values only, and ships
+The maintainer works out the encoding, writes a decoder and its tests with **made-up** values only, and ships
 it in a Looking Glass release. Your requests are never committed to this repository or to Looking Glass, and the
 private report is closed once the work is done.
 
